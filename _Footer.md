@@ -1,0 +1,1 @@
+We are not affiliated or maintained by Wynntils. Join our discord (add link here)
